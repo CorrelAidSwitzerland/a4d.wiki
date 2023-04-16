@@ -25,10 +25,10 @@ All topics are linked here.
 
 ## Topics
 
-- [R](R.md)
-- [Setup](Setup.md)
+- [[R]]
+- [[Setup]]
 - [[Github-Workflow]]
-- [R in vscode](R_in_vscode.md)
+- [[R in vscode]]
 
 
 ## Data flow main R scripts
