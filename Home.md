@@ -27,7 +27,7 @@ All topics are linked here.
 
 - [R](R.md)
 - [Setup](Setup.md)
-- [Github](Github.md)
+- [Github](Github)
 - [R in vscode](R_in_vscode.md)
 
 
